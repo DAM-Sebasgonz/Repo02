@@ -3,7 +3,7 @@
 
 Este es un texto de ejemplo para mostrar el formato del documento. En este apartado se pueden resaltar **conceptos clave** o **términos importantes** para que el lector los identifique rápidamente. El uso de **negritas** ayuda a mejorar la legibilidad y el flujo de la información.
 
-> "Esta es una cita textual de ejemplo para resaltar una idea o pensamiento relevante para el proyecto." — Autor de la cita
+> "Esta es una cita textual de ejemplo para resaltar una idea o pensamiento relevante para el proyecto." — Sebastian
 
 ### Contenido del repositorio
 
